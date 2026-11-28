@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget</title>
+<meta name="description" content="Hearth &amp; Ledger keeps one household's money in order: income, spending, budgets, savings goals and reports, all in one place and all working offline.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">&#8962;</span> Hearth &amp; Ledger</a>
+    <nav class="mainnav" aria-label="Sections">
+      <a href="#/" data-route="">Dashboard</a>
+      <a href="#/transactions" data-route="transactions">Transactions</a>
+      <a href="#/budgets" data-route="budgets">Budgets</a>
+      <a href="#/goals" data-route="goals">Goals</a>
+      <a href="#/reports" data-route="reports">Reports</a>
+      <a href="#/tools" data-route="tools">Tools</a>
+    </nav>
+    <p class="month-label">November 2026 · Rivera household</p>
+  </div>
+</header>
+<main id="view" aria-live="polite"></main>
+<footer class="site-footer">
+  <p>Hearth &amp; Ledger — a household budget that runs entirely in your browser. Your changes are saved on this device only, and the demo household can be reset any time from the Tools page.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
