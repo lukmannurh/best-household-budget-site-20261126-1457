@@ -35,3 +35,11 @@ Blind rounds: next round cutoff 28 Nov 2026 09:57 WIB (02:57 UTC).
 | Version | Submitted | Submission ID | Result | Slots left after |
 |---------|-----------|---------------|--------|------------------|
 | v1      | —         | —             | not submitted (parent submits) | — |
+
+## Submission
+
+- Submission: 01a22031-736e-725b-aac9-10060c7b680f
+- Commit: f8ec838a085b3295b2e429e8aa0cfacde9e068b4
+- Repo: https://github.com/lukmannurh/best-household-budget-site-20261126-1457
+- Claim code: AF-6BF1B-GV5J9-PVJ79-RBH9R
+- Submitted: 2026-11-28T03:27:39.101Z (parent pipeline)
